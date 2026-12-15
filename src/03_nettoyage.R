@@ -1,4 +1,3 @@
-library(lubridate)
 
 loto <- loto_raw |>
   mutate(
@@ -29,15 +28,14 @@ loto <- loto |>
 
 str(loto, width=90, strict.width="cut")
 
-aws.s3::s3write_using(
-  loto,
-  FUN = readr::write_csv,
-  object = "diffusion/projet/loto.csv",
-  bucket = bucket,
-  opts = list("region" = "")
-)
+# aws.s3::s3write_using(
+#   loto,
+#   FUN = readr::write_csv,
+#   object = "diffusion/projet/loto.csv",
+#   bucket = bucket,
+#   opts = list("region" = "")
+# )
 
-library(tidyr)
 
 numeros <- loto |>
   tidyr::pivot_longer(

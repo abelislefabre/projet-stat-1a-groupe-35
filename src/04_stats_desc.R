@@ -23,7 +23,6 @@ loto |>
   group_by(jour_de_tirage) |> 
   summarise(mean(nb_grilles_estime))
 
-library(ggplot2)
 
 loto |>
   mutate(

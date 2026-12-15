@@ -10,7 +10,7 @@ loto_raw <- aws.s3::s3read_using(
   object = file_path,
   bucket = bucket,
   opts = list("region" = ""), # !!!
-  # locale = readr::locale(decimal_mark = ","),
+  locale = readr::locale(decimal_mark = ","),
 )
 
 str(loto_raw, width=90, strict.width="cut")
